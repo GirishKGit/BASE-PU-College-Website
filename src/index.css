@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  /* 60% - Primary (Dominant Brand Color) - Modern Teal */
+  --color-primary: #0F766E;
+  /* Deep Teal */
+  --color-primary-light: #2DD4BF;
+  /* Bright Aqua */
+  --color-primary-dark: #0B4F4A;
+  /* Dark Teal */
+
+  /* 30% - Secondary (Supporting Structure) - Midnight Slate */
+  --color-secondary: #1E293B;
+  /* Slate */
+  --color-secondary-light: #334155;
+  /* Cool Slate */
+  --color-secondary-dark: #0F172A;
+  /* Deep Midnight */
+
+  /* 10% - Accent (Calls-to-Action) - Coral Pop */
+  --color-accent: #F9736A;
+  /* Coral */
+  --color-accent-light: #FFA18F;
+  /* Soft Coral */
+  --color-accent-dark: #E1574F;
+  /* Rich Coral */
+
+  /* Supporting Colors */
+  --color-success: #22C55E;
+  /* Fresh Green */
+  --color-warning: #FBBF24;
+  /* Gold */
+  --color-danger: #DC2626;
+  /* Red */
+
+  /* Fonts */
+  --font-sans: 'Inter', sans-serif;
+  --font-heading: 'Outfit', sans-serif;
+}
+
+@layer base {
+  body {
+    @apply text-slate-700 bg-[#f5fbf8] font-sans;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-heading text-slate-800;
+  }
+}
